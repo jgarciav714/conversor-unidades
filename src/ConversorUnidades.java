@@ -7,7 +7,7 @@ public class ConversorUnidades {
 
     // Celsius a Fahrenheit
     public static double celsiusAFahrenheit(double celsius) {
-        return Double.NaN;
+        return (celsius * 9.0 / 5.0) + 32;
     }
 
     // Kilogramos a libras
