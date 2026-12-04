@@ -1,20 +1,22 @@
- // Kilometros a millas
+public class ConversorUnidades {
+
+    // Kilometros a millas
     public static double kilometrosAMillas(double kilometros) {
-        return Double.NaN; // Pendiente de implementar
+        return kilometros * 0.621371;
     }
 
     // Celsius a Fahrenheit
     public static double celsiusAFahrenheit(double celsius) {
-        return Double.NaN; // Pendiente de implementar
+        return Double.NaN;
     }
 
     // Kilogramos a libras
     public static double kilogramosALibras(double kilogramos) {
-        return Double.NaN; // Pendiente de implementar
+        return Double.NaN;
     }
 
     // Centimetros a pulgadas
     public static double centimetrosAPulgadas(double centimetros) {
-        return Double.NaN; // Pendiente de implementar
+        return Double.NaN;
     }
 }
