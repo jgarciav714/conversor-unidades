@@ -47,12 +47,15 @@ Tecnologías utilizadas
 
 Estructura del proyecto
 
+```text
 conversor-unidades/
 ├── README.md
 ├── .gitignore
 └── src/
     ├── Main.java
-    └── ConversorUnidades.java
+    ├── ConversorUnidades.java
+    └── ConversorUnidadesCli.java
+
 
 Requisitos
 
@@ -94,7 +97,15 @@ Celsius a Fahrenheit	10 °C	50 °F
 Kilogramos a libras	10 kg	22.05 libras
 Centímetros a pulgadas	10 cm	3.94 pulgadas
 
-También se comprobó la opción de salida del programa.
-Repositorio
+```markdown
+### Pruebas de validación
+
+También se realizaron pruebas adicionales:
+
+- Introducción de letras cuando se solicita un valor numérico.
+- Selección de opciones no numéricas en el menú.
+- Introducción de números decimales utilizando coma.
+- Ejecución de varias conversiones sin reiniciar el programa.
+- Finalización mediante la opción 5.
 
 https://github.com/jgarciav714/conversor-unidades
