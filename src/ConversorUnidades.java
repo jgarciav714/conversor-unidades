@@ -17,6 +17,6 @@ public class ConversorUnidades {
 
     // Centimetros a pulgadas
     public static double centimetrosAPulgadas(double centimetros) {
-        return Double.NaN;
+        return centimetros / 2.54;
     }
 }
