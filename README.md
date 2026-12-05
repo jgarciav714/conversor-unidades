@@ -4,10 +4,11 @@ Aplicación de consola desarrollada en Java que permite convertir diferentes uni
 
 Integrantes y roles
 
-INTEGRANTE		USUARIO DE GITHUB	ROL Y FUNCIONALIDADES
-Jose Garcia		jgarciav714		Integrador del proyecto y conversión de kilómetros a millas
-Andres Gutierrez	Pipeganga		Conversión de Celsius a Fahrenheit y de centímetros a pulgadas
-Salomon Garcia		sgarcias2-byte		Conversión de kilogramos a libras
+Jose Garcia (jgarciav714): Integrador del proyecto y conversión de kilómetros a millas
+
+Andres Gutierrez (Pipeganga): Conversión de Celsius a Fahrenheit y de centímetros a pulgadas
+
+Salomon Garcia (sgarcias2-byte): Conversión de kilogramos a libras
 
 El equipo está conformado por tres integrantes. Debido a que el ejercicio contempla cuatro funcionalidades, Andres asumió el desarrollo de dos conversiones.
 Funcionalidades
