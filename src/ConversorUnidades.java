@@ -12,7 +12,7 @@ public class ConversorUnidades {
 
     // Kilogramos a libras
     public static double kilogramosALibras(double kilogramos) {
-        return Double.NaN;
+    return kilogramos * 2.20462;
     }
 
     // Centimetros a pulgadas
