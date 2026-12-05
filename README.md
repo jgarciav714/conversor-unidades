@@ -1,102 +1,99 @@
-\# Conversor de Unidades
+Conversor de Unidades
 
+Aplicación de consola desarrollada en Java que permite convertir diferentes unidades de medida utilizadas en contextos de logística internacional.
 
+Integrantes y roles
 
-\## Descripción
+INTEGRANTE		USUARIO DE GITHUB	ROL Y FUNCIONALIDADES
+Jose Garcia		jgarciav714		Integrador del proyecto y conversión de kilómetros a millas
+Andres Gutierrez	Pipeganga		Conversión de Celsius a Fahrenheit y de centímetros a pulgadas
+Salomon Garcia		sgarcias2-byte		Conversión de kilogramos a libras
 
+El equipo está conformado por tres integrantes. Debido a que el ejercicio contempla cuatro funcionalidades, Andres asumió el desarrollo de dos conversiones.
+Funcionalidades
 
+El programa ofrece un menú interactivo con las siguientes opciones:
 
-Aplicación de consola desarrollada en Java que permite realizar conversiones entre diferentes unidades de medida.
+    Kilómetros a millas.
 
+    Celsius a Fahrenheit.
 
+    Kilogramos a libras.
 
-\## Funcionalidades
+    Centímetros a pulgadas.
 
+    Salir.
 
+Fórmulas utilizadas
 
-El programa ofrece las siguientes conversiones:
+    Kilómetros a millas: kilómetros × 0.621371.
 
+    Celsius a Fahrenheit: (Celsius × 9 / 5) + 32.
 
+    Kilogramos a libras: kilogramos × 2.20462.
 
-1\. Kilómetros a millas.
+    Centímetros a pulgadas: centímetros / 2.54.
 
-2\. Celsius a Fahrenheit.
+Tecnologías utilizadas
 
-3\. Kilogramos a libras.
+    Java.
 
-4\. Centímetros a pulgadas.
+    Git.
 
+    GitHub.
 
+    PowerShell para ejecutar y probar la aplicación.
 
-También incluye una opción para salir del programa.
+Estructura del proyecto
 
+conversor-unidades/
+├── README.md
+├── .gitignore
+└── src/
+    ├── Main.java
+    └── ConversorUnidades.java
 
+Requisitos
 
-\## Fórmulas utilizadas
+    Tener instalado Java JDK.
 
+    Tener Git instalado para trabajar con el repositorio.
 
+Instrucciones de ejecución
 
-| Conversión | Fórmula |
+Clonar el repositorio:
 
-|---|---|
+git clone https://github.com/jgarciav714/conversor-unidades.git
 
-| Kilómetros a millas | km × 0.621371 |
+Entrar en la carpeta:
 
-| Celsius a Fahrenheit | (°C × 9/5) + 32 |
+cd conversor-unidades
 
-| Kilogramos a libras | kg × 2.20462 |
+Compilar el proyecto:
 
-| Centímetros a pulgadas | cm ÷ 2.54 |
+javac -d out src/*.java
 
-
-
-\## Requisitos
-
-
-
-\- Java JDK instalado.
-
-\- Terminal o PowerShell.
-
-
-
-\## Ejecución
-
-
-
-Desde la carpeta principal del proyecto, ejecutar:
-
-
-
-```bash
-
-javac -d out src/\*.java
+Ejecutar la aplicación:
 
 java -cp out Main
 
-```
+Flujo de trabajo colaborativo
 
+El desarrollo se realizó utilizando Git y GitHub, siguiendo un flujo de trabajo basado en ramas y Pull Requests.
 
+Cada funcionalidad fue desarrollada en una rama independiente. Posteriormente, se creó un Pull Request hacia main, se solicitó la revisión de otro integrante, se registró un comentario de revisión, se obtuvo la aprobación y finalmente se realizó el merge.
 
-\## Integrantes
+Las cuatro funcionalidades fueron integradas en la rama principal mediante cuatro Pull Requests.
+Pruebas realizadas
 
+Se ejecutó el programa desde la rama principal y se verificaron las cuatro conversiones utilizando los siguientes valores:
+Conversión	Entrada	Resultado esperado aproximado
+Kilómetros a millas	10 km	6.21 millas
+Celsius a Fahrenheit	10 °C	50 °F
+Kilogramos a libras	10 kg	22.05 libras
+Centímetros a pulgadas	10 cm	3.94 pulgadas
 
+También se comprobó la opción de salida del programa.
+Repositorio
 
-\- Jose Garcia - jgarciav714
-
-\- Andres Gutierrez - Pipeganga
-
-\- Salomon Garcia - sgarcias2-byte
-
-
-
-\## Colaboración
-
-
-
-El proyecto utiliza Git y GitHub para gestionar el trabajo colaborativo mediante ramas, commits, Pull Requests, revisiones y fusiones.
-
-
-
-Los cambios se desarrollan en ramas independientes y se integran a `main` mediante Pull Requests.
-
+https://github.com/jgarciav714/conversor-unidades
